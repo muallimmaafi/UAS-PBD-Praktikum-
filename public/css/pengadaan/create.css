@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 0;
+}
+
+.container {
+    background-color: #fff;
+    width: 900px;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+h3 {
+    margin: 20px 0 10px;
+    color: #444;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+label {
+    margin-bottom: 6px;
+    color: #444;
+    font-weight: 600;
+    display: block;
+    font-size: 14px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    width: 100%;
+    font-size: 14px;
+    background-color: #fff;
+    transition: 0.2s ease;
+}
+
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='16' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+}
+
+input:focus,
+select:focus {
+    border-color: #2F6BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(47,107,255,0.3);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table thead th {
+    background-color: #f0f1f5;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+    text-align: left;
+}
+
+table tbody td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+table tbody input,
+table tbody select {
+    margin-bottom: 0;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.harga,
+.subtotal {
+    background-color: #f5f5f5;
+}
+
+button,
+.btn-submit,
+.btn-cancel,
+#addRow,
+.hapus-row {
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-block;
+    border: none;
+    transition: 0.2s;
+}
+
+#addRow {
+    background-color: #2F6BFF;
+    color: #fff;
+    margin: 15px 0;
+}
+
+#addRow:hover {
+    background-color: #1e4ecc;
+}
+
+.hapus-row {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 8px 12px;
+}
+
+.hapus-row:hover {
+    background-color: #b02a37;
+}
+
+.btn-submit {
+    background-color: #2F6BFF;
+    color: white;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background-color: #1e4ecc;
+}
+
+.btn-cancel {
+    background-color: #777;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.btn-cancel:hover {
+    background-color: #5f5f5f;
+}
+
+#subtotal_nilai,
+#ppn,
+#total_nilai {
+    background-color: #f5f5f5;
+    font-weight: 600;
+}
